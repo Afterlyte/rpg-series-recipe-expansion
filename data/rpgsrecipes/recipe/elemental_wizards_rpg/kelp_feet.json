@@ -1,0 +1,31 @@
+{
+    "type": "minecraft:smithing_transform",
+    "template": {
+        "item": "additional_rpg_jewelry:aquamarine"
+    },
+    "base": {
+        "item": "elemental_wizards_rpg:elemental_feet"
+    },
+    "addition": {
+        "item": "minecraft:kelp"
+    },
+    "result": {
+        "id": "elemental_wizards_rpg:kelp_feet"
+    },
+    "fabric:load_conditions": [
+        {
+            "condition": "fabric:all_mods_loaded",
+            "values": ["elemental_wizards_rpg","additional_rpg_jewelry"]
+        }
+    ],
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "elemental_wizards_rpg"
+        },
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "additional_rpg_jewelry"
+        }
+    ]
+}
