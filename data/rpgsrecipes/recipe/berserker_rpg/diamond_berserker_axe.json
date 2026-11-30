@@ -1,0 +1,31 @@
+{
+    "type": "minecraft:smithing_transform",
+    "template": {
+        "item": "jewelry:ruby"
+    },
+    "base": {
+        "item": "berserker_rpg:iron_berserker_axe"
+    },
+    "addition": {
+        "item": "minecraft:diamond"
+    },
+    "result": {
+        "id": "berserker_rpg:diamond_berserker_axe"
+    },
+    "fabric:load_conditions": [
+        {
+            "condition": "fabric:all_mods_loaded",
+            "values": ["berserker_rpg","jewelry"]
+        }
+    ],
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "berserker_rpg"
+        },
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "jewelry"
+        }
+    ]
+}
