@@ -1,8 +1,13 @@
 {
     "type": "minecraft:smithing_transform",
-    "template": {
-        "item": "jewelry:jade"
-    },
+    "template": [
+        {
+            "item": "jewelry:jade"
+        },
+        {
+            "item": "jewelry:ruby"
+        }
+    ],
     "base": {
         "item": "artificers:artillerist_feet"
     },

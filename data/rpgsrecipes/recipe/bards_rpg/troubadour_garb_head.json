@@ -1,0 +1,32 @@
+{
+    "type": "minecraft:smithing_transform",
+    "template": [
+        {
+            "item": "jewelry:topaz"
+        },
+        {
+            "item": "jewelry:citrine"
+        }
+    ],
+    "base": {
+        "item": "bards_rpg:entertainer_garb_head"
+    },
+    "addition": {
+        "item": "minecraft:rabbit_hide"
+    },
+    "result": {
+        "id": "bards_rpg:troubadour_garb_head"
+    },
+    "fabric:load_conditions": [
+        {
+            "condition": "fabric:all_mods_loaded",
+            "values": ["bards_rpg"]
+        }
+    ],
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "bards_rpg"
+        }
+    ]
+}
