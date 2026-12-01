@@ -1,5 +1,5 @@
 # RPG Series Recipe Expansion
-A datapack designed to expand the available recipe options for upgrading equipment in the RPG Series mods by daedelus_dev, for the purposes of seamlessly progressing equipment tiers while keeping enchantments and other custom NBT data within the items
+A datapack designed to expand the available recipe options for upgrading equipment in the RPG Series mods by daedelus_dev and various partner projects, for the purposes of seamlessly progressing equipment tiers while keeping enchantments and other custom component data within the items
 
 Current list of recipe additions (2.0.1):
 1. Archers: Iron Spear -> Diamond Spear ; Composite Longbow -> Mechanical Shortbow/Royal Longbow ; Archer armor -> Ranger armor
