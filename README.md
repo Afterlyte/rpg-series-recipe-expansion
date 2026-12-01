@@ -1,13 +1,14 @@
 # RPG Series Recipe Expansion
 A datapack designed to expand the available recipe options for upgrading equipment in the RPG Series mods by daedelus_dev, for the purposes of seamlessly progressing equipment tiers while keeping enchantments and other custom NBT data within the items
 
-Current list of recipe features include:
-1. Ranger armor smithing recipes using Jade (Jewelry) and Turtle Scute
-2. Assassin armor smithing recipes using Ruby (Jewelry) and Rabbit Hide
-3. Berserker armor smithing recipes using Ruby (Jewelry) and Netherite Scrap
-4. Crusader armor smithing recipes using Sapphire (Jewelry) and Ghast Tears
-5. Prior armor smithing recipes using Citrine (Jewelry) and Ghast Tears
-6. Elemental robes smthing recipes using their respective Jewelry gems (Topaz/Tanzanite) and respective upgrade ingredient (Ender Pearl/Blaze Powder/Prismarine Shard)
-9. Diamond weapon upgrades for the Claymore, Dagger, Double Axe, Glaive, Great Hammer, Holy Staff, Holy Wand, Kite Shield, Mace, Sickle and Spear, using their class-applicable Jewelry gem (see above) and Diamonds
-10. Elemental staff smithing recipes using their respective Jewelry gems and respective upgrade ingredient (Ender Pearl/Blaze Powder/Prismarine Crystals), upgrading from either the Wizard Staff or their respective Wands
-11. Mechanical Shortbow and Royal Longbow smithing recipes from the Composite Longbow using Jade (Jewelry) and either Redstone or Diamonds
+Current list of recipe additions (2.0.1):
+1. Archers: Iron Spear -> Diamond Spear ; Composite Longbow -> Mechanical Shortbow/Royal Longbow ; Archer armor -> Ranger armor
+2. Mercenaries and Artificers: Flintlock -> Diamond Flintlock ; Iron Pike -> Diamond Pike ; Frontier armor -> Artillerist armor
+3. Bard: Harp Crossbow -> Diamond Harp Crossbow ; Wooden Lute -> Diamond Lute ; Golden Lyre -> Diamond Lyre ; Iron Rapier -> Diamond Rapier ; Entertainer garb -> Troubadour garb
+4. Berserker: Iron Berserker Axe -> Diamond Berserker Axe ; Wildling armor -> Northling armor
+5. Elemental Wizards: Elemental Staff -> Aqua, Terra, Wind Staff ; Elemental Apprentice robes -> Aqua, Terra, Wind robes
+6. Forcemaster: Iron Knuckle -> Diamond Knuckle ; Oriene armor -> Phasleb armor
+7. Oathsworn Paladins: Iron Smith's Hammer -> Diamond Smith's Hammer ; Iron Longsword -> Diamond Longsword
+8. Paladins and Priests: Iron Claymore -> Diamond Claymore ; Iron Great Hammer -> Diamond Great Hammer -> Holy Staff/Diamond Holy Wand -> Diamond Holy Staff ; Holy Wand -> Diamond Holy Wand ; Iron Kite Shield -> Diamond Kite Shield ; Iron Mace -> Diamond Mace ; Paladin armor -> Crusader armor ; Priest robes -> Prior robes
+9. Rogues and Warriors: Iron Dagger -> Diamond Dagger ; Iron Double Axe -> Diamond Double Axe ; Iron Glaive -> Diamond Glaive ; Iron Sickle -> Diamond Sickle ; Rogue armor -> Assassin armor ; Warrior armor -> Berserker armor
+10. Wizards: Wizard Staff -> Arcane/Fire/Frost Staff ; Arcane Wand -> Arcane Staff ; Fire Wand -> Fire Staff ; Frost Wand -> Frost Staff ; Wizard Robes -> Arcane/Fire/Frost Robes
