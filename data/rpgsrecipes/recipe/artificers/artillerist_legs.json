@@ -9,7 +9,7 @@
         }
     ],
     "base": {
-        "item": "artificers:artillerist_legs"
+        "item": "artificers:peasant_legs"
     },
     "addition": {
         "item": "minecraft:turtle_scute"

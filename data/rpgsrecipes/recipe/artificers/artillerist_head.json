@@ -9,7 +9,7 @@
         }
     ],
     "base": {
-        "item": "artificers:artillerist_head"
+        "item": "artificers:peasant_head"
     },
     "addition": {
         "item": "minecraft:turtle_scute"

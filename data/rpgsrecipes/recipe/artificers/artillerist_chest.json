@@ -9,7 +9,7 @@
         }
     ],
     "base": {
-        "item": "artificers:artillerist_chest"
+        "item": "artificers:peasant_chest"
     },
     "addition": {
         "item": "minecraft:turtle_scute"
