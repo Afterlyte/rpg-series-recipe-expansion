@@ -10,7 +10,8 @@
         "item": "minecraft:obsidian"
     },
     "result": {
-        "id": "elemental_wizards_rpg:staff_terra"
+        "id": "elemental_wizards_rpg:staff_terra",
+        "components": {"spell_engine:spell_container":{"spell_ids":["elemental_wizards_rpg:terra_stone_spear"],"access":"MAGIC","pool":"elemental_wizards_rpg:weapon/terra_staff"}}
     },
     "fabric:load_conditions": [
         {

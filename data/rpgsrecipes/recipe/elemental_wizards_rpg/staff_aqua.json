@@ -10,7 +10,8 @@
         "tag": "mrpg_lib:coral_plants"
     },
     "result": {
-        "id": "elemental_wizards_rpg:staff_aqua"
+        "id": "elemental_wizards_rpg:staff_aqua",
+        "components": {"spell_engine:spell_container":{"spell_ids":["elemental_wizards_rpg:aqua_water_whip"],"access":"MAGIC","pool":"elemental_wizards_rpg:weapon/aqua_staff"}}
     },
     "fabric:load_conditions": [
         {

@@ -10,7 +10,8 @@
         "item": "minecraft:wind_charge"
     },
     "result": {
-        "id": "elemental_wizards_rpg:staff_wind"
+        "id": "elemental_wizards_rpg:staff_wind",
+        "components": {"spell_engine:spell_container":{"spell_ids":["elemental_wizards_rpg:wind_air_cutter"],"access":"MAGIC","pool":"elemental_wizards_rpg:weapon/wind_staff"}}
     },
     "fabric:load_conditions": [
         {
