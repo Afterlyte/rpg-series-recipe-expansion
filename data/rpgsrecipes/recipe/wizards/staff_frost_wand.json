@@ -10,8 +10,7 @@
         "item": "minecraft:prismarine_crystals"
     },
     "result": {
-        "id": "wizards:staff_frost",
-        "components": {"spell_engine:spell_container":{"spell_ids":["wizards:frostbolt"],"access":"MAGIC","pool":"wizards:weapon/frost_staff"}}
+        "id": "wizards:staff_frost"
     },
     "fabric:load_conditions": [
         {

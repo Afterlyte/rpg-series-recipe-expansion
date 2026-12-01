@@ -10,8 +10,7 @@
         "item": "minecraft:blaze_powder"
     },
     "result": {
-        "id": "wizards:staff_fire",
-        "components": {"spell_engine:spell_container":{"spell_ids":["wizards:fire_blast"],"access":"MAGIC","pool":"wizards:weapon/fire_staff"}}
+        "id": "wizards:staff_fire"
     },
     "fabric:load_conditions": [
         {

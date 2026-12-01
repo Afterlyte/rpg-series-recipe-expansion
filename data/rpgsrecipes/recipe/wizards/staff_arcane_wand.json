@@ -10,8 +10,7 @@
         "item": "minecraft:ender_pearl"
     },
     "result": {
-        "id": "wizards:staff_arcane",
-        "components": {"spell_engine:spell_container":{"spell_ids":["wizards:arcane_blast"],"access":"MAGIC","pool":"wizards:weapon/arcane_staff"}}
+        "id": "wizards:staff_arcane"
     },
     "fabric:load_conditions": [
         {
