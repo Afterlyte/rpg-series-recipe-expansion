@@ -9,7 +9,7 @@ Current list of smithing recipe additions (and the mods required for the recipes
 3. Bard: Diamond Harp Crossbow, Diamond Lute Diamond Lyre, Diamond Rapier, Troubadour garb
     - Requires [Bard (RPG Series Plus)](https://www.curseforge.com/minecraft/mc-mods/bard-more-rpg-classes) and [Jewelry (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/jewelry)
 4. Berserker: Diamond Berserker Axe, Northling armor
-    - Requires [Berserker (RPG Series Plus)](https://www.curseforge.com/minecraft/mc-mods/berserker-rpg-class), [Jewelry (RPG Series Plus)](https://www.curseforge.com/minecraft/mc-mods/jewelry) and [More RPG Library](https://www.curseforge.com/minecraft/mc-mods/more-rpg-library)
+    - Requires [Berserker (RPG Series Plus)](https://www.curseforge.com/minecraft/mc-mods/berserker-rpg-class), [Jewelry (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/jewelry) and [More RPG Library](https://www.curseforge.com/minecraft/mc-mods/more-rpg-library)
 5. Elemental Wizards: Aqua Staff, Terra Staff, Wind Staff, Aqua robes, Terra robes, Wind robes
     - Requires [Elemental Wizards (RPG Series Plus)](https://www.curseforge.com/minecraft/mc-mods/elemental-wizards-rpg-class), [Jewelry (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/jewelry) and [More RPG Library](https://www.curseforge.com/minecraft/mc-mods/more-rpg-library)
 6. Forcemaster: Diamond Knuckle, Phasleb armor
