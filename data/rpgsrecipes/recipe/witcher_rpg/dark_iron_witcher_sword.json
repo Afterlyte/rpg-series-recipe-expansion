@@ -1,0 +1,31 @@
+{
+    "type": "minecraft:smithing_transform",
+    "template": {
+        "item": "mrpg_lib:hardened_leather"
+    },
+    "base": {
+        "item": "witcher_rpg:steel_witcher_sword"
+    },
+    "addition": {
+        "item": "witcher_rpg:dark_iron_ingot"
+    },
+    "result": {
+        "id": "witcher_rpg:dark_iron_witcher_sword"
+    },
+    "fabric:load_conditions": [
+        {
+            "condition": "fabric:all_mods_loaded",
+            "values": ["witcher_rpg","mrpg_lib"]
+        }
+    ],
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "witcher_rpg"
+        },
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "mrpg_lib"
+        }
+    ]
+}
