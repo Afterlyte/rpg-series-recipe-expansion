@@ -17,12 +17,12 @@ Current list of smithing recipe additions (and the mods required for the recipes
 7. Oathsworn Paladins: Diamond Smith's Hammer, Diamond Longsword
     - Requires [Oathsworn Paladins (RPG Series Plus)](https://www.curseforge.com/minecraft/mc-mods/oathsworn-paladins) and [Jewelry (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/jewelry)
 8. Paladins and Priests: Diamond Claymore, Diamond Great Hammer, Diamond Holy Staff, Diamond Holy Wand, Diamond Kite Shield, Diamond Mace, Crusader armor, Prior robes
-    - Requires [Paladins & Priests (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/paladins-and-priestshttps://www.curseforge.com/minecraft/mc-mods/paladins-and-priests) and [Jewelry (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/jewelry)
+    - Requires [Paladins & Priests (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/paladins-and-priests) and [Jewelry (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/jewelry)
 9. Rogues and Warriors: Diamond Dagger, Diamond Double Axe, Diamond Glaive, Diamond Sickle, Assassin armor, Berserker armor
     - Requires [Rogues & Warriors (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/rogues-and-warriors) and [Jewelry (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/jewelry)
 10. Witcher: Dark Iron Witcher Sword, Dark Steel Witcher Sword, Diamond Witcher Sword, Meteorite Silver Witcher Sword, Meteorite Witcher Sword
     - Requires [Witcher (RPG Series Plus)](https://www.curseforge.com/minecraft/mc-mods/witcher-rpg-class) and [More RPG Library](https://www.curseforge.com/minecraft/mc-mods/more-rpg-library)
 11. Wizards: Arcane Staff, Fire Staff, Frost Staff, Arcane robes, Fire robes, Frost robes
-    - Requires [Wizards (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/wizardshttps://www.curseforge.com/minecraft/mc-mods/wizards) and [Jewelry (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/jewelry)
+    - Requires [Wizards (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/wizards) and [Jewelry (RPG Series)](https://www.curseforge.com/minecraft/mc-mods/jewelry)
 
 If you have any issues or suggestions (mods, recipe changes/additions) feel free to create an Issue!
