@@ -3,9 +3,14 @@
     "template": {
         "item": "jewelry:jade"
     },
-    "base": {
-        "item": "archers:composite_longbow"
-    },
+    "base": [
+        {
+            "item": "archers:composite_longbow"
+        },
+        {
+            "item": "minecraft:bow"
+        }
+    ],
     "addition": {
         "item": "minecraft:redstone"
     },

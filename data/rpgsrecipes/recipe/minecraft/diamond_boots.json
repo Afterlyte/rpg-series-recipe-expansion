@@ -1,0 +1,32 @@
+{
+    "type": "minecraft:smithing_transform",
+    "template": {
+        "item": "jewelry:sapphire"
+    },
+    "base": [
+        {
+            "item": "minecraft:iron_boots"
+        },
+        {
+            "item": "minecraft:chainmail_boots"
+        }
+    ],
+    "addition": {
+        "item": "minecraft:diamond"
+    },
+    "result": {
+        "id": "minecraft:diamond_boots"
+    },
+    "fabric:load_conditions": [
+        {
+            "condition": "fabric:all_mods_loaded",
+            "values": ["jewelry"]
+        }
+    ],
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "jewelry"
+        }
+    ]
+}
