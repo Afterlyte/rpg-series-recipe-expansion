@@ -1,13 +1,8 @@
 {
     "type": "minecraft:smithing_transform",
-    "template": [
-        {
-            "item": "jewelry:jade"
-        },
-        {
-            "item": "jewelry:ruby"
-        }
-    ],
+    "template": {
+        "item": "jewelry:jade"
+    },
     "base": {
         "item": "artificers:flintlock"
     },
