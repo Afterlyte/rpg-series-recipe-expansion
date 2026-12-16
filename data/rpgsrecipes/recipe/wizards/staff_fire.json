@@ -11,12 +11,23 @@
     },
     "result": {
         "id": "wizards:staff_fire",
-        "components": {"spell_engine:spell_container":{"spell_ids":["wizards:fire_blast"],"access":"MAGIC","pool":"wizards:weapon/fire_staff"}}
+        "components": {
+            "spell_engine:spell_container": {
+                "spell_ids": [
+                    "wizards:fire_blast"
+                ],
+                "access": "MAGIC",
+                "pool": "wizards:weapon/fire_staff"
+            }
+        }
     },
     "fabric:load_conditions": [
         {
             "condition": "fabric:all_mods_loaded",
-            "values": ["wizards","jewelry"]
+            "values": [
+                "wizards",
+                "jewelry"
+            ]
         }
     ],
     "neoforge:conditions": [

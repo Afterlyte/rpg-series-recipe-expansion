@@ -15,7 +15,10 @@
     "fabric:load_conditions": [
         {
             "condition": "fabric:all_mods_loaded",
-            "values": ["witcher_rpg","mrpg_lib"]
+            "values": [
+                "witcher_rpg",
+                "mrpg_lib"
+            ]
         }
     ],
     "neoforge:conditions": [

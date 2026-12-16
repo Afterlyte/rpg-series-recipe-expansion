@@ -1,21 +1,24 @@
 {
-	"type": "minecraft:smithing_transform",
+    "type": "minecraft:smithing_transform",
     "template": {
         "item": "jewelry:ruby"
     },
-	"base": {
+    "base": {
         "item": "rogues:iron_dagger"
     },
-	"addition": {
+    "addition": {
         "item": "minecraft:diamond"
     },
-	"result": {
+    "result": {
         "id": "rogues:diamond_dagger"
-	},
+    },
     "fabric:load_conditions": [
         {
             "condition": "fabric:all_mods_loaded",
-            "values": ["rogues","jewelry"]
+            "values": [
+                "rogues",
+                "jewelry"
+            ]
         }
     ],
     "neoforge:conditions": [

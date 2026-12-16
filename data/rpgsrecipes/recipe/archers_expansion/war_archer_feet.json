@@ -1,0 +1,39 @@
+{
+    "type": "minecraft:smithing_transform",
+    "template": {
+        "item": "jewelry:jade"
+    },
+    "base": {
+        "item": "archers:archer_armor_feet"
+    },
+    "addition": {
+        "item": "minecraft:netherite_scrap"
+    },
+    "result": {
+        "id": "archers_expansion:war_archer_feet"
+    },
+    "fabric:load_conditions": [
+        {
+            "condition": "fabric:all_mods_loaded",
+            "values": [
+                "archers_expansion",
+                "jewelry",
+                "archers"
+            ]
+        }
+    ],
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "archers_expansion"
+        },
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "jewelry"
+        },
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "archers"
+        }
+    ]
+}

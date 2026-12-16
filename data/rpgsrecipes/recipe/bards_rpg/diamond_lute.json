@@ -20,7 +20,10 @@
     "fabric:load_conditions": [
         {
             "condition": "fabric:all_mods_loaded",
-            "values": ["bards_rpg","jewelry"]
+            "values": [
+                "bards_rpg",
+                "jewelry"
+            ]
         }
     ],
     "neoforge:conditions": [

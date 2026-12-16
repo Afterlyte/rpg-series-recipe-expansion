@@ -15,7 +15,10 @@
     "fabric:load_conditions": [
         {
             "condition": "fabric:all_mods_loaded",
-            "values": ["berserker_rpg","jewelry"]
+            "values": [
+                "berserker_rpg",
+                "jewelry"
+            ]
         }
     ],
     "neoforge:conditions": [

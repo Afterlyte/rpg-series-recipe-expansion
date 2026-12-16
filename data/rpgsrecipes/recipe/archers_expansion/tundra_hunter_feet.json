@@ -1,0 +1,49 @@
+{
+    "type": "minecraft:smithing_transform",
+    "template": [
+        {
+            "item": "jewelry:jade"
+        },
+        {
+            "item": "jewelry:tanzanite"
+        }
+    ],
+    "base": {
+        "item": "archers:archer_armor_feet"
+    },
+    "addition": {
+        "item": "mrpg_lib:polar_bear_fur"
+    },
+    "result": {
+        "id": "archers_expansion:tundra_hunter_feet"
+    },
+    "fabric:load_conditions": [
+        {
+            "condition": "fabric:all_mods_loaded",
+            "values": [
+                "archers_expansion",
+                "jewelry",
+                "mrpg_lib",
+                "archers"
+            ]
+        }
+    ],
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "archers_expansion"
+        },
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "jewelry"
+        },
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "mrpg_lib"
+        },
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "archers"
+        }
+    ]
+}
